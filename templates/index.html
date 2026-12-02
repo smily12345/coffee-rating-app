@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#38251c">
+  <meta name="description" content="Discover and vote for your favourite coffee.">
+  <title>Coffee Rating — Find your favourite</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <script src="{{ url_for('static', filename='script.js') }}" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/" aria-label="Coffee Rating home"><span class="brand-mark">☕</span><span>Coffee <strong>Rating</strong></span></a>
+    <a class="header-link" href="#coffees">Explore coffees <span aria-hidden="true">↘</span></a>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> YOUR DAILY CUP, SETTLED</p>
+        <h1 id="hero-title">Find Your Favourite<br><em>Coffee</em> <span aria-hidden="true">☕</span></h1>
+        <p class="hero-description">Every cup has a story. Browse the classics, cast your vote, and help the coffee community crown its favourite.</p>
+        <a class="hero-cta" href="#coffees">Pick your favourite <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="hero-art" role="img" aria-label="A freshly brewed cup of coffee">
+        <div class="hero-photo"></div>
+        <div class="hero-note"><span class="note-icon">✦</span><span><strong>Good coffee.</strong><br>Better company.</span></div>
+      </div>
+      <div class="hero-bottom">
+        <span>THE PEOPLE'S COFFEE LIST</span>
+        <span class="scroll-cue">SCROLL TO SIP <span aria-hidden="true">↓</span></span>
+      </div>
+    </section>
+
+    <section class="community-bar" aria-label="Community voting stats">
+      <div class="community-intro"><span class="live-dot"></span> THE COMMUNITY HAS SPOKEN</div>
+      <div class="stat"><strong id="total-votes">—</strong><span>votes poured</span></div>
+      <div class="stat popular-stat"><span class="popular-label">CURRENT FAVOURITE</span><strong id="popular-name">Loading…</strong></div>
+      <div class="stat"><strong id="coffee-count">—</strong><span>coffees to explore</span></div>
+    </section>
+
+    <section class="coffee-section" id="coffees" aria-labelledby="coffee-title">
+      <div class="section-heading">
+        <div><p class="eyebrow">A LITTLE SOMETHING FOR EVERY MOOD</p><h2 id="coffee-title">Meet the <em>contenders.</em></h2></div>
+        <p class="section-aside">One click. One vote.<br>Choose the cup you love.</p>
+      </div>
+      <div id="coffee-grid" class="coffee-grid" aria-live="polite" aria-busy="true">
+        <p class="loading-message">Warming up the coffee list…</p>
+      </div>
+      <p id="page-error" class="page-error" role="alert" hidden></p>
+    </section>
+    <section class="closing-note" aria-label="A note about voting"><span>✳</span><p>Good taste is personal.<br><em>Your vote makes it count.</em></p><span>✳</span></section>
+  </main>
+
+  <footer class="site-footer"><a class="brand footer-brand" href="/">☕ <span>Coffee <strong>Rating</strong></span></a><span>Made with ❤️ and Coffee</span><span class="footer-year">A COMMUNITY BREW</span></footer>
+</body>
+</html>
